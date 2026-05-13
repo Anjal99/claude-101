@@ -1,0 +1,15 @@
+{
+  "name": "claude-from-zero",
+  "version": "1.0.0",
+  "description": "A free 3-course starter path for new Claude users, leading into the Claude Co-work Bootcamp.",
+  "private": true,
+  "scripts": {
+    "start": "serve -s . -l ${PORT:-3000} --no-clipboard"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
